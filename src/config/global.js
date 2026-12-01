@@ -46,7 +46,7 @@ export default {
           },
           {
             numero: '1.2',
-            titulo: 'Concepto de Identidad corporativa',
+            titulo: 'Concepto de identidad corporativa',
             hash: 't_1_2',
           },
           {
@@ -122,11 +122,6 @@ export default {
         titulo: 'Glosario',
       },
       {
-        nombreRuta: 'complementario',
-        icono: 'far fa-folder-open',
-        titulo: 'Material complementario',
-      },
-      {
         icono: 'fas fa-book',
         titulo: 'Referencias bibliográficas',
         nombreRuta: 'referencias',
@@ -148,50 +143,6 @@ export default {
       },
     ],
   },
-  complementario: [
-    {
-      tema: 'Construcción de la identidad corporativa',
-      referencia: 'Arias, M. (2020). Formato modelo brief de primer contacto.',
-      tipo: 'Documento Word',
-      descarga: '/downloads/Formato modelo brief de primer contacto.doc',
-    },
-    {
-      tema: 'Construcción de la identidad corporativa',
-      referencia: 'Arias, M. (2020). Modelo brief de primer contacto.',
-      tipo: 'Documento PDF',
-      descarga: '/downloads/Modelo brief de primer contacto.pdf',
-    },
-    {
-      tema: 'Construcción de la identidad corporativa',
-      referencia: 'Arias, M. (2020). Formato modelo brief de campaña táctica.',
-      tipo: 'Documento Word',
-      descarga: '/downloads/Formato modelo brief de campaña táctica.doc',
-    },
-    {
-      tema: 'Construcción de la identidad corporativa',
-      referencia: 'Arias, M. (2020). Modelo brief de campaña táctica.',
-      tipo: 'Documento PDF',
-      descarga: '/downloads/Modelo brief de campaña táctica.pdf',
-    },
-    {
-      tema: 'Manual de identidad corporativa',
-      referencia: 'Fernández, R. (2009). Segmentación de mercados.',
-      tipo: 'Libro digital',
-      descarga: '/downloads/manual_de_identidad.pdf',
-    },
-    {
-      tema: 'Manejo de Illustrator',
-      referencia: 'Adobe Illustrator. (2015). Guía ACA Illustrator SPA.',
-      tipo: 'Documento PDF',
-      descarga: '/downloads/Guia ACA Illustrator SPA.pdf',
-    },
-    {
-      tema: 'Concepto de imagen corporativa',
-      referencia: 'Orozko, M. (s. f.). 13 Manuales de Marca para Inspirarte.',
-      tipo: 'Página <em>web</em>',
-      link: 'https://sirope.es/branding/manual-de-marca-inspirar/',
-    },
-  ],
   glosario: [
     {
       termino: 'Carátula',
@@ -219,7 +170,7 @@ export default {
         'diseño en el cual las letras componentes del escrito encuentran uniones especiales o formas particulares más características. Marca en la cual la palabra funciona como imagen (Veraldi- Scherman, 2004).',
     },
     {
-      termino: 'Manual de Identidad Corporativa',
+      termino: 'Manual de identidad corporativa',
       significado:
         'conjunto de normas que regulan el uso y aplicación de la identidad corporativa en el plano del diseño.',
     },
@@ -237,93 +188,65 @@ export default {
   referencias: [
     {
       referencia: 'Adobe Illustrator. (2015). Guía ACA Illustrator SPA. Adobe.',
-      link: 'https://helpx.adobe.com/co/illustrator/user-guide.html',
     },
     {
       referencia: 'Adobe. (2010). Manual de Identidad Corporativa. Adobe.',
-      link: 'https://express.adobe.com/page/xXUs3z85NhNaq/',
     },
     {
       referencia:
         'Alcaldía de Medellín. (2020). Libro de Marca Municipio de Medellín.',
-      link:
-        'https://www.medellin.gov.co/irj/go/km/docs/pccdesign/medellin/Temas/NuestroGobierno/Publicaciones/Shared%20Content/Documentos/2020/Librodemarca-AlcaldiaMedelliinV1.pdf',
     },
     {
       referencia:
         'Animal Planet. (2008). International Off-Air Brand Guidelines.',
-      link: 'https://logoblink.com/img/2009/01/animal_planet1.pdf',
     },
     {
       referencia:
         'Currás Pérez, R. (2010). Identidad e imagen corporativas: revisión conceptual e interrelación.',
-      link: 'http://192.100.164.85/handle/20.500.12249/815',
     },
     {
       referencia:
         'Fernández, J. C. A. (2016). Comunicación y marketing. Esic editorial.',
-      link: '',
     },
     {
       referencia: 'Fender. (2015). The Fender Brand.',
-      link:
-        'https://assets.spotlight.fender.com/styleguides/Fender_Brand_Guide.pdf',
     },
     {
       referencia: 'Foursquare. (2011). Brand Book.',
-      link:
-        'https://playfoursquare.s3.amazonaws.com/press/foursquare-brandbook.pdf',
     },
     {
       referencia: 'Labarta, F. (2014). Guía para Crear Mensajes y Contenidos.',
-      link:
-        'https://www.amazon.es/Mensajes-Contenidos-Publicitarios-Economia-Empresa/dp/8416100098',
     },
     {
       referencia: 'Llopis, E. (2015). Crear la Marca Global. ESIC Editorial.',
-      link:
-        'https://books.google.com.co/books?id=1cFuCAAAQBAJ&pg=PA57&hl=es&source=gbs_toc_r&cad=2#v=onepage&q&f=false',
     },
     {
       referencia:
         'Orozko. M. (s. f.). 13 Manuales de Marca para Inspirarte. Sirope. Consultado el 04 de junio de 2020.',
-      link: 'https://sirope.es/manual-de-marca-inspirar/',
     },
     {
       referencia:
         'Pepsi. (2012). Live for Now. Brand Guidelines. Work in Progress.',
-      link:
-        'http://www.refinariadesign.com.br/manuais/PEPSI/brandbook-manual-de-identidade-pepsi-2012.pdf',
     },
     {
       referencia: 'Pinterest. (2015). Pinterest Brand Guidelines for Partners.',
-      link:
-        'https://s.pinimg.com/sub/business/guides/pinterest-brand-guidelines-en-02.pdf',
     },
     {
       referencia:
         'Reimers Design. (s. f.). Pequeño Diccionario del Diseñador. Consultado el 27 de mayo de 2020.',
-      link:
-        'http://losqueno.com/wp-content/uploads/2015/04/DICCIONARIO-DISE--O.pdf',
     },
     {
       referencia: 'Sánchez, G. (2020). Glosario Gráfico.',
-      link: 'http://www.glosariografico.com/categoria_tipografia?page=4',
     },
     {
       referencia: 'Twitter. (2020). Brand Guidelines.',
-      link: 'https://about.x.com/en/who-we-are/brand-toolkit',
     },
     {
       referencia: 'Unicef. (2008). Brand Tool Kit. Unicef.',
-      link:
-        'https://www.unicef.org/jordan/media/7166/file/ANNEX_G_-_Brand_book_V3.1.pdf',
     },
     {
       referencia:
         'Usabilitypost. (2019). A Guide to Choosing Colors for Your Brand.',
-      link:
-        'https://usabilitypost.com/2008/09/29/a-guide-to-choosing-colors-for-your-brand/',
     },
   ],
   creditos: [
@@ -331,12 +254,13 @@ export default {
       titulo: 'ECOSISTEMA DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Milady Tatiana Villamil Castellanos',
-          cargo: 'Responsable del ecosistema',
-          centro: 'Dirección General',
+          nombre: 'Claudia Johanna Gómez Pérez',
+          cargo:
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Claudia Johanna Gómez Pérez',
+          nombre: 'Edison Eduardo Mantilla Cuadros',
           cargo: 'Responsable de línea de producción',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -361,18 +285,13 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Pedro Alonso Bolivar González',
-          cargo: 'Desarrollador <em>full stack</em>',
+          nombre: 'Lizeth Karina Manchego Suarez',
+          cargo: 'Desarrolladora <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Maria Alejandra Vera Briceño',
           cargo: 'Animadora y productora multimedia',
-          centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Lucenith Pinilla Moreno',
-          cargo: 'Actividad didactica',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],

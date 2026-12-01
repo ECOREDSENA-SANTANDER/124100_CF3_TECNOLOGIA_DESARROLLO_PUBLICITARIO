@@ -76,7 +76,7 @@
         .hr.mb-2
         p.mb-2 - Tipografías instalables en todos los sistemas operativos.
         .hr.mb-2
-        p.mb-2 - Paleta de colores con valores RGB, CMYK, Hexadecimal y Pantone si es el caso.
+        p.mb-2 - Paleta de colores con valores RGB, CMYK, hexadecimal y pantone si es el caso.
         .hr.mb-2
         p.mb-2 - Fotografías para anuncios publicitarios y presentaciones, ya sean originales o de un stock.
         .hr.mb-2

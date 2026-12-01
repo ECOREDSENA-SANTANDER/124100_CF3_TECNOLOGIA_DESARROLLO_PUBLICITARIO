@@ -28,7 +28,7 @@
 
     Separador
     #t_1_2.titulo-segundo.mb-5
-      h2 1.2 Concepto de Identidad corporativa
+      h2 1.2 Concepto de identidad corporativa
 
     p.mb-4(data-aos="fade-right") El concepto de identidad corporativa puede ser muy diverso, dependiendo del punto de vista del que se plantee; sin embargo, existen ciertos elementos comunes que se deben tener en cuenta para comprenderlo:
     
@@ -98,7 +98,7 @@
         img.mm.img-a.img-t.mb-2(src='@/assets/curso/tema1/img10.png' alt="")(data-aos="zoom-in")
       .col-lg-4.col-md-12.col-12.ps-lg-0
         .bg1.p-5
-          p.mb-4(data-aos="fade-right") Es la percepción que se tiene de una empresa, producto o servicio y que hace que el mercado desee o no acercarse a esa marca De la misma forma que una persona es percibida por los demás, las marcas lo son por el mercado y de esto depende el tipo de consumidor para el que sea más atractiva o con el que se identifique más.
+          p.mb-4(data-aos="fade-right") Es la percepción que se tiene de una empresa, producto o servicio y que hace que el mercado desee o no acercarse a esa marca. De la misma forma que una persona es percibida por los demás, las marcas lo son por el mercado y de esto depende el tipo de consumidor para el que sea más atractiva o con el que se identifique más.
 
     Separador
     #t_1_4.titulo-segundo.mb-5
@@ -114,9 +114,9 @@
               .bloque-texto-a__texto.p-4
                 p.mb-0 La identidad visual tiene estrecha relación con la imagen y la identidad corporativa, al ser un elemento muy importante para las Mipymes en la actualidad; debido a que permite que las acciones que la empresa realice en cuanto a comunicación en los diferentes medios, conserven la estética y garantice que la imagen y la identidad de la marca no se afecten o se malinterpreten.
     
-    .d-flex.mb-4  
-      h3.title-card-acento-contenido Elementos
-      h3.title-card-comp &nbsp;de la identidad visual
+    .titulo-tercer-nivel.mb-5(data-aos="fade-right")
+            img.titulo-tercer-nivel__icon(src='@/assets/curso/bg/1.svg')
+            h3.titulo-tercer-nivel__text.mb-0.px-0.py-2  Elementos de la identidad visual
     
     p.mb-4(data-aos="fade-right") Es necesario que se tengan en cuenta los siguientes elementos de la identidad visual, con el propósito de hacer un manejo adecuado de la comunicación:
     
@@ -186,7 +186,7 @@
           p(numero="1" titulo="Brief") Como ya es costumbre, para el desarrollo de estrategias de comunicación y mercadeo de una empresa, siempre el punto de partida es el brief y en la identidad corporativa no es la excepción, siendo un elemento vital de la comunicación de la compañía. Algunos modelos del brief incluyen elementos de la planeación estratégica de la empresa; sin embargo, es importante tenerlos en cuenta y hacerles un análisis detallado: misión, visión, políticas de la empresa, filosofía y valores. Estos son factores que pueden hacer presencia en el diseño de marca y en el modelo comunicacional que se defina para la empresa, producto o servicio.
           p(numero="2" titulo="Propuesta de valor") Es uno de los elementos de comunicación más relevantes para la compañía. Se enfoca en el beneficio que el producto, servicio o empresa otorga al consumidor, convirtiéndose en la razón por la cual es adquirido.
           p(numero="3" titulo="Análisis del consumidor") Es importante que la marca represente claramente al consumidor; no basta con la segmentación, es muy importante conocer aspectos psicográficos del #[em target].
-          p(numero="4" titulo="Personalidad de marca") Este punto puede definir aspectos muy importantes de la marca y de su identidad. Es vital que el empresario entienda que La marca no le pertenece, ya que es de los consumidores y es para ellos que debe diseñarse; los colores, los gráficos, los símbolos y el estilo de comunicación depende de la personalidad de la marca.
+          p(numero="4" titulo="Personalidad de marca") Este punto puede definir aspectos muy importantes de la marca y de su identidad. Es vital que el empresario entienda que la marca no le pertenece, ya que es de los consumidores y es para ellos que debe diseñarse; los colores, los gráficos, los símbolos y el estilo de comunicación depende de la personalidad de la marca.
           .row(numero="5" titulo="Formato")
             .col-lg-12 
               p.mb-4 Definición del formato gráfico que se adoptará, de acuerdo con la necesidad y estilo que se le va a dar a la identidad:
@@ -284,7 +284,7 @@
             .col-lg-3
               img.img-a.img-t.mb-3(src="@/assets/curso/tema1/img32.svg", alt="alt")(data-aos="zoom-in")
             .col-lg-9
-              p.mb-4 Si bien hay algunas marcas son construidas con iniciales, estas son más complicadas de recordar y generan menos empatía con el mercado objetivo.
+              p.mb-4 Si bien hay algunas marcas que son construidas con iniciales, estas son más complicadas de recordar y generan menos empatía con el mercado objetivo.
           .row.justify-content-center.align-items-center.p-3(numero="6" titulo="Registrable")
             .col-lg-3
               img.img-a.img-t.mb-3(src="@/assets/curso/tema1/img27.svg", alt="alt")(data-aos="zoom-in")
@@ -795,7 +795,7 @@
                 li.d-flex
                   .lista-ol--cuadro__vineta.mor
                     span 3
-                  p.mb-0 #[b Sicología]<br>El color expresa disposiciones de ánimo y provoca sinestesias (sentimientos por estímulos), que modifican la actitud y el comportamiento del público objetivo.
+                  p.mb-0 #[b Psicología]<br>El color expresa disposiciones de ánimo y provoca sinestesias (sentimientos por estímulos), que modifican la actitud y el comportamiento del público objetivo.
                 li
                 li.d-flex
                   .lista-ol--cuadro__vineta.mor
@@ -805,7 +805,7 @@
                 li.d-flex
                   .lista-ol--cuadro__vineta.mor
                     span 5
-                  p.mb-0 #[b Efectividad]<br>El color adecuado, al mejorar la atención y al actuar sobre la sicología humana, favorece la efectividad del mensaje publicitario.
+                  p.mb-0 #[b Efectividad]<br>El color adecuado, al mejorar la atención y al actuar sobre la psicología humana, favorece la efectividad del mensaje publicitario.
           
 
     p.mb-4(data-aos="fade-right") Por lo anterior y basado de igual manera en el autor, la sugerencia con respecto a la utilización de los colores es la siguiente:    
