@@ -468,8 +468,7 @@ export default {
         },
         {
           id: 16,
-          texto:
-            '¿Cuál es una función del espacio de trabajo de Illustrator?',
+          texto: '¿Cuál es una función del espacio de trabajo de Illustrator?',
           imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
