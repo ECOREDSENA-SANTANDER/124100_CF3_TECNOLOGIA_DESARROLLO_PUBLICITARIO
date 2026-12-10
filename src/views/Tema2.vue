@@ -12,7 +12,7 @@
         .bloque-texto-a.color-acento-contenido.prim.p-4.p-md-5
           .row.m-0.align-items-center.justify-content-between
             .col-lg-4.mb-4.mb-lg-0
-              img.img-a.img-t(src='@/assets/curso/tema2/img1.svg', alt='')(data-aos="zoom-in")
+              img.img-a.img-t(src='@/assets/curso/tema2/img1.svg')(data-aos="zoom-in")
             .col-lg-8
               .bloque-texto-a__texto.p-5
                 p.mb-0 Para desarrollar una marca efectiva, es fundamental dominar #[em software] de diseño vectorial. Aunque existen diversas opciones en la #[em web] para crear logotipos, no se recomienda utilizar íconos o gráficos estándar, ya que estos limitan la autenticidad y representatividad de la empresa.

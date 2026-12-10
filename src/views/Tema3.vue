@@ -14,7 +14,7 @@
         .bloque-texto-a.color-acento-contenido.prim.p-4.p-md-5.mb-5 
           .row.m-0.align-items-center.justify-content-between
             .col-lg-4.mb-4.mb-lg-0
-              img.img-a.img-t(src='@/assets/curso/tema3/img1.svg', alt='')(data-aos="zoom-in")
+              img.img-a.img-t(src='@/assets/curso/tema3/img1.svg')(data-aos="zoom-in")
             .col-lg-8
               .bloque-texto-a__texto.p-5
                 p.mb-0 Tal como sucede con muchos de los documentos que se elaboran para las empresas, en el área de mercadeo y comunicación, el manual corporativo no tiene un estándar en cuanto a contenido se refiere; ya que, dependiendo de las necesidades de la empresa, el tamaño, sus canales de distribución, los medios de comunicación y el tipo de mercado que maneje, estos manuales tendrán más o menos elementos.
@@ -30,7 +30,7 @@
         .bg8.p-4
           .row.justify-content-center.align-items-center
             .col-lg-4.col-md-4.col-12
-              img.img-a.img-t(src='@/assets/curso/tema3/img2.svg', alt='')(data-aos="zoom-in")
+              img.img-a.img-t(src='@/assets/curso/tema3/img2.svg')(data-aos="zoom-in")
             .col-lg-8.col-md-12.col-12
               p.mb-4(data-aos="fade-right") A continuación, se indican las figuras retóricas más utilizadas en la publicidad, relacionando algunos ejemplos escritos y visuales que se destacan. Lo cual, es basado en el sitio #[em web] Retoricas.com (2009) y la recopilación que hace la profesora de lenguaje y comunicación Mónica San Martín:
             
@@ -57,7 +57,7 @@
         .bloque-texto-a.color-acento-contenido.prim.p-4.p-md-5.mb-5 
           .row.m-0.align-items-center.justify-content-between
             .col-lg-4.mb-4.mb-lg-0
-              img.img-a.img-t(src='@/assets/curso/tema3/img3.svg', alt='')(data-aos="zoom-in")
+              img.img-a.img-t(src='@/assets/curso/tema3/img3.svg')(data-aos="zoom-in")
             .col-lg-8
               .bloque-texto-a__texto.p-5
                 p.mb-0(data-aos="fade-right") El manual de identidad corporativa es un instrumento de uso cotidiano en la empresa, por esta razón debe alojarse en varios medios y lo ideal es que todos los departamentos de la empresa pueden acudir a él cuando sea necesario; por ello, la mejor opción es tenerlo disponible en medios digitales, en un sitio #[em web] donde todos los empleados puedan consultarlo y descargar los recursos necesarios para el desarrollo de la comunicación. Dichos recursos son:
@@ -85,7 +85,7 @@
         p.mb-3 - Archivos fuente de material publicitario y promocional.
 
       .col-md-10.col-10.col-lg-4
-        img.img-a.img-t(src='@/assets/curso/tema3/img4.svg', alt='')(data-aos="zoom-in")
+        img.img-a.img-t(src='@/assets/curso/tema3/img4.svg')(data-aos="zoom-in")
     
     p.mb-4(data-aos="fade-right") El manual siendo un elemento muy preciado para la empresa, debe ser de primer nivel; de ahí, la importancia de desarrollar una marca que responda a las características del producto y a la personalidad del mercado objetivo, con un manejo eficaz de las estrategias de comunicación para lograr el posicionamiento de marca adecuado.
     

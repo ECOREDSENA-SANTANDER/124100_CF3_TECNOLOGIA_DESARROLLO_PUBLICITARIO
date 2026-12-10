@@ -247,7 +247,7 @@ export default {
             { id: 'd', texto: 'Un personaje de marca.', esCorrecta: true },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+            'Se evidencia una adecuada comprensión de la estructura del <i>brief</i> y la segmentación del mercado.',
           mensaje_incorrecto:
             'Se recomienda revisar los contenidos sobre identidad corporativa, diseño vectorial y manual de identidad.',
         },
@@ -423,7 +423,7 @@ export default {
         {
           id: 14,
           texto:
-            'En *Illustrator*, ¿qué recurso permite crear, seleccionar y manipular objetos gráficos?',
+            'En Illustrator, ¿qué recurso permite crear, seleccionar y manipular objetos gráficos?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
@@ -469,7 +469,7 @@ export default {
         {
           id: 16,
           texto:
-            '¿Cuál es una función del espacio de trabajo de *Illustrator*?',
+            '¿Cuál es una función del espacio de trabajo de Illustrator?',
           imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
