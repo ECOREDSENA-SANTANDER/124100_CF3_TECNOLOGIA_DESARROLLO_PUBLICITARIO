@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="59.183" viewBox="0 0 67 59.183">
+  <g id="Grupo_1100937" data-name="Grupo 1100937" transform="translate(-217.124 -4211.903)">
+    <path id="_12068" data-name="12068" d="M66.039,71.828c-6.861-.947-14.108-.716-20.351,2.283C37.03,78.27,31.344,87.7,31.126,97.3s4.784,19.038,12.512,24.741a35.81,35.81,0,0,0,27.37,6.013c9.53-1.727,18.474-7.326,23.445-15.638,3.187-5.33,4.677-11.911,2.916-17.867a24.409,24.409,0,0,0-5.793-9.521A42.8,42.8,0,0,0,66.039,71.828Z" transform="translate(186.005 4142.442)" fill="#26aab7"/>
+    <path id="Trazado_873155" data-name="Trazado 873155" d="M303.26,44.546a1.582,1.582,0,1,0-.106-2.456A1.573,1.573,0,0,0,303.26,44.546Z" transform="translate(175.411 4517.667) rotate(-90)" fill="#7d6eb2"/>
+    <path id="Trazado_873156" data-name="Trazado 873156" d="M321.56,66.974a3.448,3.448,0,1,0-1.687-4.918A3.468,3.468,0,0,0,321.56,66.974Z" transform="translate(165.365 4541.332) rotate(-90)" fill="#ffd947"/>
+    <circle id="Elipse_11521" data-name="Elipse 11521" cx="3.689" cy="3.689" r="3.689" transform="translate(274.826 4258.119) rotate(-90)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  </g>
+</svg>
